@@ -198,6 +198,8 @@ Innerhalb von `factory/`:
 
 Der Ordner `docs/` enthält Berichte und Studien des fp32-Hauptzweigs, aus dem diese Distro stammt. Sie ist auf Deutsch:
 
+- [`docs/ERGEBNISSE_UEBERSICHT.md`](docs/ERGEBNISSE_UEBERSICHT.md) – Übersicht der belegten Kernbefunde mit Grenzen (auch [englisch](docs/ERGEBNISSE_UEBERSICHT.en.md))
+- [`docs/METHODIK.md`](docs/METHODIK.md) – wie gemessen wird: Kriterium vorher, Rot-Probe, mehrere Saaten (auch [englisch](docs/METHODIK.en.md))
 - [`docs/BUGFIXES.md`](docs/BUGFIXES.md) – behobene Fehler mit Ursache
 - [`docs/STUDIE_WEIGHT_TYING.md`](docs/STUDIE_WEIGHT_TYING.md), [`docs/inferenz/`](docs/inferenz/) – Studien und Inferenzberichte der Evolutionsstufen
 - [`docs/INT8_FORK_ERGEBNISSE.md`](docs/INT8_FORK_ERGEBNISSE.md) – Auswertung der Chinchilla-Prinzessin im int8-Fork (2026-08-27)

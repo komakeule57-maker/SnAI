@@ -200,6 +200,8 @@ Inside `factory/`:
 
 The `docs/` folder holds reports and studies of the fp32 main branch this distro is derived from. It is written in German:
 
+- [`docs/ERGEBNISSE_UEBERSICHT.en.md`](docs/ERGEBNISSE_UEBERSICHT.en.md) – overview of documented core findings and their limits (English)
+- [`docs/METHODIK.en.md`](docs/METHODIK.en.md) – how measurements are made: criterion first, red probe, several seeds (English)
 - [`docs/BUGFIXES.md`](docs/BUGFIXES.md) – fixed bugs with root causes
 - [`docs/STUDIE_WEIGHT_TYING.md`](docs/STUDIE_WEIGHT_TYING.md), [`docs/inferenz/`](docs/inferenz/) – studies and inference reports of the evolution stages
 - [`docs/INT8_FORK_ERGEBNISSE.md`](docs/INT8_FORK_ERGEBNISSE.md) – evaluation of the Chinchilla princess in the int8 fork (2026-08-27)
